@@ -1,5 +1,4 @@
 Welcome to the donga wiki!
-# Getting Started
 
 ## 프로젝트 소개
 이 프로젝트는 GitHub를 활용한 소프트웨어 개발 및 협업을 목적으로 합니다.
